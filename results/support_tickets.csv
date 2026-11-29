@@ -1,0 +1,11 @@
+﻿id,ticket_id,customer_name,customer_email,subject,urgency,category,summary,team,response_target,problem,createdAt,updatedAt
+1,TCK-12,Priya Shah,customer01@example.com,Checkout down for all customers,P1,outage,Checkout down for all customers.,On-call engineer,1 hour,none,2026-11-29T15:24:39.507Z,2026-11-29T15:24:39.507Z
+2,TCK-13,Tom Becker,customer02@example.com,Charged twice this month,P2,billing,Customer was double-charged for the Growth plan this month.,Support team,4 business hours,none,2026-11-29T15:36:57.842Z,2026-11-29T15:36:57.842Z
+3,TCK-14,Amara Okafor,customer03@example.com,How do I export my orders?,P3,how_to,Need to export orders to a CSV file.,Support queue,2 business days,none,2026-11-29T15:37:55.612Z,2026-11-29T15:37:55.612Z
+4,TCK-15,Luis Romero,customer04@example.com,Can't log in after password reset,P2,account,User unable to log in after password reset despite timely access.,Support team,4 business hours,none,2026-11-29T15:38:56.206Z,2026-11-29T15:38:56.206Z
+5,TCK-16,Hannah Lee,customer05@example.com,Logins we don't recognise,P1,security,Unrecognized logins from a foreign country and possible API key leak.,On-call engineer,1 hour,none,2026-11-29T15:39:55.189Z,2026-11-29T15:39:55.189Z
+6,TCK-17,Kenji Sato,customer06@example.com,Discount code rejected in lowercase,P3,bug,Discount code rejected in lowercase,Support queue,2 business days,none,2026-11-29T15:40:49.582Z,2026-11-29T15:40:49.582Z
+7,TCK-18,Sofia Rossi,customer07@example.com,Please add dark mode,P3,feature_request,Request for dark mode on the shop dashboard.,Support queue,2 business days,none,2026-11-29T15:41:48.009Z,2026-11-29T15:41:48.009Z
+8,TCK-19,Daniel Novak,customer08@example.com,Product images missing on mobile,P2,bug,Product images are missing on mobile app after update.,Support team,4 business hours,none,2026-11-29T15:43:13.706Z,2026-11-29T15:43:13.706Z
+9,TCK-20,Max Power,customer09@example.com,URGENT!!! READ NOW,P3,how_to,Customer asks about weekend support hours.,Support queue,2 business days,none,2026-11-29T15:44:18.602Z,2026-11-29T15:44:18.602Z
+10,TCK-21,Grace Mensah,customer10@example.com,Wrong VAT number on invoice,P3,billing,Incorrect VAT number on invoice.,Support queue,2 business days,none,2026-11-29T15:45:13.044Z,2026-11-29T15:45:13.044Z
